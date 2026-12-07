@@ -206,3 +206,33 @@ html.dark-theme .theme-toggle {
     text-align: right;
   }
 }
+
+/* Fix mobile navigation menu */
+@media screen and (max-width: 600px) {
+  .site-header {
+    position: relative;
+    z-index: 100;
+    overflow: visible;
+  }
+
+  .site-nav {
+    z-index: 101;
+  }
+
+  html.dark-theme .site-nav {
+    background-color: #161616;
+    border-color: #444;
+  }
+
+  html.dark-theme .site-nav .menu-icon {
+    color: #e6e6e6;
+  }
+
+  html.dark-theme .site-nav .menu-icon svg {
+    fill: #e6e6e6;
+  }
+
+  html.dark-theme .site-nav .page-link {
+    color: #e6e6e6 !important;
+  }
+}
