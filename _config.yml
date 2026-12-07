@@ -1,4 +1,9 @@
-description: "Experimental economist"
+title: "Andrea Marietta Leina"
+description: "Experimental and behavioural economist. Postdoctoral researcher at the University of Bologna, studying cooperation, beliefs and the low-carbon transition."
+
+url: "https://andreamariettaleina.com"
+baseurl: ""
+
 email: "andrea[dot]mariettaleina[at]unibo.it"
 github_username: "marietss"
 
@@ -7,6 +12,7 @@ theme: minima
 plugins:
   - jekyll-seo-tag
   - jekyll-feed
+  - jekyll-sitemap
 
 sass:
   style: compressed
